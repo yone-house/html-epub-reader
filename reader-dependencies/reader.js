@@ -566,8 +566,6 @@ function updatePageInfo(location) {
 }
 
 
-
-//TODO: tidy this up later -- page-list hrefs point at the nav doc, so match on file name
 function currentPage(location) {
   if (!book.pageList || !book.pageList.pageList) {
     return "";
@@ -657,7 +655,7 @@ function handleKeys(event) {
   }
 }
 
-//swipes come through epub.js, these just remember where a touch began
+//swipes come through epub.js, these remember where touch started
 let swipeStartX = 0;
 let swipeStartY = 0;
 
@@ -1267,7 +1265,7 @@ for (const id of ["theme-select", "ink-control", "scripts-control", "alt-control
   });
 }
 
-//errs on the side of asking -- the sandbox can stop scripts anyway, this just decides whether to bother people
+//errs on the side of asking -- the sandbox can stop scripts anyway, this just decides whether to ask or not
 async function hasScripts() {
   const manifest = book.packaging.manifest;
   const ids = Object.keys(manifest);
