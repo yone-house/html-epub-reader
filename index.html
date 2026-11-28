@@ -391,6 +391,11 @@
       min-width: 0;
     }
 
+    #download-link {
+      display: inline-flex; 
+      align-items: center;
+    }
+
     #book-title {
       margin: 0;
       padding: 0 8px;
@@ -430,7 +435,7 @@
       overflow-x: hidden !important;
     }
 
-    button, select {
+    button, select, #download-link {
       padding: 6px 12px;
       border: 1px solid var(--border);
       /*border-radius: 4px;*/
@@ -440,9 +445,13 @@
       font-size: 0.9rem;
     }
 
-    button:hover, select:hover { filter: brightness(0.9); }
+    #download-link {
+      position: relative;
+    }
+
+    button:hover, select:hover, #download-link:hover { filter: brightness(0.9); }
     
-    button:focus-visible, select:focus-visible, a:focus-visible, #viewer:focus-visible {
+    button:focus-visible, select:focus-visible, a:focus-visible, #viewer:focus-visible   {
       outline: 2px solid var(--focus-ring);
       outline-offset: 2px;
     }
@@ -529,6 +538,22 @@
       height: 20px;
     }
 
+    #download-close {
+      background: none;
+      border: none;
+      padding: 0 4px;
+      margin-left: 10px;
+      font-size: 22px;
+      vertical-align: middle;
+      position: absolute;
+      right: -25px;
+    }
+
+    #download-close:hover { 
+      opacity: 1; 
+      transform: scale(1.5);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       * {
         transition-property: none !important;
@@ -573,6 +598,13 @@
     <input type="file" id="book-file" accept=".epub,application/epub+zip" hidden>
     <button id="toc-toggle" aria-expanded="false" aria-controls="toc-drawer"><span aria-hidden="true">☰</span> Contents</button>
     <button id="search-toggle" aria-expanded="false" aria-controls="toc-drawer"><span aria-hidden="true">🔍</span> Search</button>
+
+    <div id="download-link">
+      <a href="html-epub-reader.zip" style="color: currentColor; text-decoration: none;">Offline download</a>&ensp;<svg role="img" aria-label="ZIP folder" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="18px" width="18px" fill="currentColor"><path d="M16,12V10h2v2H16Zm0,2H14V12h2v2Zm0,2V14h2v2H16ZM11.18,8l-2-2H4V18H14V16h2v2h4V8H16v2H14V8H11.18ZM4,20q-0.82,0-1.41-0.59T2,18V6Q2,5.18 2.59,4.59T4,4h6l2,2h8q0.83,0 1.41,0.59Q22,7.18 22,8V18q0,0.82-0.59,1.41T20,20H4Zm0-2V8V6V18Z"/></svg>
+      <button type="button" aria-label="Close download link" id="download-close" onclick="this.parentElement.style.display='none'"">
+        &times;
+      </button>
+    </div>
 
     <div id="title-area">
       <h1 id="book-title" hidden></h1>
