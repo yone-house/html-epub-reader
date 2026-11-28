@@ -171,7 +171,7 @@ async function render() {
     }
   });
 
-  //only left/justified paragraphs get the Text Align setting -- centred poems etc. stay put
+  //only left/justified paragraphs get the Text Align setting -- centered poems etc. stay put
   rendition.hooks.content.register(function (contents) {
     const paras = contents.document.querySelectorAll("p, li");
     for (let i = 0; i < paras.length; i++) {
