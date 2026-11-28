@@ -1,5 +1,4 @@
-//simple JS epub reader for epub-reader.html document :-)
-//made for the flash drive zines -- open epub-reader.html straight off the drive, no install
+//simple JS epub reader for epub-reader.html document :-)
 
 const $ = (id) => document.getElementById(id);
 
