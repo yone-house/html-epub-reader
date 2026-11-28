@@ -9,7 +9,7 @@ The reader is an HTML document that opens in your browser. The JavaScript that d
 
 ## How to use
 
- Online: visit [reader.yone.house](https://reader.yone.house).
+ Online: visit [html-epub.pages.dev](https://html-epub.pages.dev).
  
  Offline: [download ZIP folder](html-epub-reader.zip), extract files, and double-click epub-reader.html to open in your default browser.
 
