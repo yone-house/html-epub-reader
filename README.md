@@ -72,9 +72,9 @@ WARNING: Most EPUB readers block in-book scripts for security. This one allows s
 
 ## Files in ZIP
 
-epub-reader.html:     the reader
+**epub-reader.html:**     the reader
 
-reader-dependencies/:  reader.js, fonts.js, epub.js, JSZip, Fluoro, their open-source licenses, and the favicon
+**reader-dependencies/:**  reader.js, fonts.js, epub.js, JSZip, Fluoro, their open-source licenses, and the favicon
 
 
 ## Credits
