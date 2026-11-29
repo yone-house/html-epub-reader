@@ -13,7 +13,7 @@ The reader is an HTML document that opens in your browser. The JavaScript that d
 
  Online: visit [html-epub.pages.dev](https://html-epub.pages.dev).
  
- Offline: [download ZIP folder](html-epub-reader.zip), extract files, and double-click epub-reader.html to open in your default browser.
+ Offline: [download ZIP folder](html-epub-reader.zip), extract files, and double-click epub-reader.html to open in your default browser. *All files must stay in the same folder and subfolder.*
 
 1. Click "Open book" and choose an .epub file.
 2. If the book contains scripts, you'll be asked whether to allow them. Only say yes for books you trust.
