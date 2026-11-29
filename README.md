@@ -1,8 +1,10 @@
 # HTML EPUB Reader
 
-Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made specifically with accessible zine & small-press publishing and distribution.
+Version 1.0
 
-Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or download the ZIP for offline use and sharing. Both work the same way. Local copies (in ZIP) are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop.*
+Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made with disability justice, zine/small press publishing, and offline distribution specifically in mind.
+
+Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or download the ZIP for offline use and sharing. Both work the same way. Local copies (in ZIP) are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop, and the online version is not optimized for mobile.*
 
 The reader is an HTML document that opens in your browser. The JavaScript that drives it is in the reader-dependencies folder, and feel free to open any of it in a text editor to see what it does. It saves nothing to your computer, and doesn't connect to the internet on its own when using a local copy (links inside a book can still open websites).
 
