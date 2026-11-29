@@ -1,5 +1,7 @@
 //simple JS epub reader for epub-reader.html document :-)
 
+//v1.0
+
 const $ = (id) => document.getElementById(id);
 
 let book = null;
@@ -34,7 +36,7 @@ const fonts = {
 //---
 //Opening book
 //---
-//can't just fetch() the books off the drive (file:// is blocked), so people pick the file instead
+//can't just fetch() the books (file:// is blocked?), so users pick the file instead
 
 $("open-book").onclick = () => $('book-file').click();
 
@@ -98,7 +100,8 @@ $("book-file").addEventListener("change", async function () {
 //---
 //Displaying book
 //---
-//epub.js can't switch flow on the fly, so mode/theme changes throw the rendition away and redo it
+//epub.js can't switch flow dynamically, so mode/theme changes throw the rendition away and redraw it
+//slows things down especially on riso mode, would like to fix
 
 async function render() {
   stopReading();
@@ -182,7 +185,7 @@ async function render() {
     }
   });
 
-  //has to come AFTER renderTo or rendition is still null on first open
+  //has to come *after* renderTo or rendition is still null on first open
   rendition.hooks.content.register(function (contents) {
     const all = contents.document.querySelectorAll("a[href], aside");
     for (let i = 0; i < all.length; i++) {
@@ -390,7 +393,7 @@ function pageMaxWidth() {
 //---
 //Styling the book
 //---
-//these rules go inside each chapter iframe -- the page's own CSS can't reach there
+//these rules go inside each chapter iframe--page's own CSS can't reach there
 
 function applyStyles() {
   document.body.setAttribute("data-theme", $("theme-select").value);
@@ -742,7 +745,7 @@ function scrub(element) {
 }
 
 //---
-//Reading aloud
+//Read aloud
 //---
 
 function visibleBlocks(contents) {
