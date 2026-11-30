@@ -1,10 +1,10 @@
 # HTML EPUB Reader
 
-Version 1.0
+Version 1.0.0
 
 Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made with disability justice, zine/small press publishing, and offline distribution specifically in mind.
 
-Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or [download the HTML file](https://raw.githubusercontent.com/yone-house/html-epub-reader/refs/heads/main/epub-reader.html) for offline use and sharing. Both work the same way. Local downloaded copies are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop, and the online version is not optimized for mobile.*
+Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or [download the HTML file](https://github.com/yone-house/html-epub-reader/releases/download/v1.0.0/epub-reader.html) for offline use and sharing. Both work the same way. Local downloaded copies are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop, and the online version is not optimized for mobile.*
 
 The reader is an HTML document that opens in your browser. The JavaScript that drives it is in the reader-dependencies folder--feel free to open any of it in a text editor to see what it does. It saves nothing to your computer, and doesn't connect to the internet on its own when using an offline copy.
 
@@ -13,7 +13,7 @@ The reader is an HTML document that opens in your browser. The JavaScript that d
 
  Online: visit [html-epub.pages.dev](https://html-epub.pages.dev).
  
- Offline: [download the single HTML file]([html-epub-reader.zip](https://raw.githubusercontent.com/yone-house/html-epub-reader/refs/heads/main/epub-reader.html), and open it in any browser. Works offline, online, and in private browsing.
+ Offline: [download the single HTML file](https://github.com/yone-house/html-epub-reader/releases/download/v1.0.0/epub-reader.html), and open it in any browser. Works offline, online, and in private browsing.
 
 1. Click "Open book" and choose an .epub file.
 2. If the book contains scripts, you'll be asked whether to allow them. Only say yes for books you trust.
