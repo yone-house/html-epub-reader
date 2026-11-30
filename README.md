@@ -4,7 +4,7 @@ Version 1.0
 
 Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made with disability justice, zine/small press publishing, and offline distribution specifically in mind.
 
-Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or download the ZIP for offline use and sharing. Both work the same way. Local copies (in ZIP) are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop, and the online version is not optimized for mobile.*
+Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or [download the HTML file](https://raw.githubusercontent.com/yone-house/html-epub-reader/refs/heads/main/epub-reader.html) for offline use and sharing. Both work the same way. Local downloaded copies are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently, the offline version only works on desktop, and the online version is not optimized for mobile.*
 
 The reader is an HTML document that opens in your browser. The JavaScript that drives it is in the reader-dependencies folder--feel free to open any of it in a text editor to see what it does. It saves nothing to your computer, and doesn't connect to the internet on its own when using an offline copy.
 
@@ -13,7 +13,7 @@ The reader is an HTML document that opens in your browser. The JavaScript that d
 
  Online: visit [html-epub.pages.dev](https://html-epub.pages.dev).
  
- Offline: [download ZIP folder](html-epub-reader.zip), extract files, and double-click epub-reader.html to open in your default browser. *All files must stay in the same folder and subfolder.*
+ Offline: [download the single HTML file]([html-epub-reader.zip](https://raw.githubusercontent.com/yone-house/html-epub-reader/refs/heads/main/epub-reader.html), and open it in any browser. Works offline, online, and in private browsing.
 
 1. Click "Open book" and choose an .epub file.
 2. If the book contains scripts, you'll be asked whether to allow them. Only say yes for books you trust.
@@ -72,7 +72,7 @@ The offline copy does not connect to the internet on its own (links inside a boo
 WARNING: Most EPUB readers block in-book scripts for security. This one allows scripts after asking first, and you can change that setting later under Options > Display > Book Scripts. Don't allow scripts for books you don't trust.
 
 
-## Files in ZIP
+## Source files
 
 **epub-reader.html:**     the reader
 
@@ -98,4 +98,4 @@ This project is open-source under [MIT License](LICENSE).
 
 ## Feedback
 
-Comments and concerns, especially about accessibility, are welcome at doorbell@yone.house
+Comments and concerns, especially about accessibility, are welcome at [doorbell@yone.house](mailto:doorbell@yone.house).
