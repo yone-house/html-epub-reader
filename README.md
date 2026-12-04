@@ -2,7 +2,7 @@
 
 Version 1.0.0
 
-Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made with disability justice, zine/small press publishing, and offline distribution specifically in mind. No installation required 🙂‍↕️.
+Securely read EPUBs in your web browser with reflowable and accessible controls, primarily built on [epub.js](https://github.com/futurepress/epub.js). Made with disability justice, zine/small press publishing, and offline distribution specifically in mind. No installation required (⁠◕⁠ᴗ⁠◕⁠✿⁠).
 
 Use it online at [html-epub.pages.dev](https://html-epub.pages.dev), or [download the single HTML file](https://github.com/yone-house/html-epub-reader/releases/download/v1.0.0/epub-reader.html) for offline use and sharing. Both work the same way. Local downloaded copies are fully-functional without internet connection, and can be distributed with hardware or other offline means. *Currently in v1.0.0, the offline version only works on desktop and Android, and neither the online nor offline versions are optimized for mobile.*
 
