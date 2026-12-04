@@ -15,7 +15,7 @@ The reader is an HTML document that opens in your browser. It saves nothing to y
  
  Offline: [download the single HTML file](https://github.com/yone-house/html-epub-reader/releases/download/v1.0.0/epub-reader.html), and open it in any browser. Works offline, online, and in private browsing.
 
-1. Click "Open book" and choose an .epub file. ([Download "how-to-epub.epub"](https://github.com/yone-house/html-epub-reader/blob/b6ce0c2a32712aebb3cdbd2bb89b8d13b303b6c4/how-to-epub-v1.0.0.epub) from this repository for a zine guide to making an epub!)
+1. Click "Open book" and choose an .epub file. ([Download "how-to-epub.epub"](https://github.com/yone-house/html-epub-reader/releases/download/v1.0.0/how-to-epub-v1.0.0.epub) from this repository for a zine guide to making an epub!)
 2. If the book contains scripts, you'll be asked whether to allow them. Only say yes for books you trust.
 3. Read! Click "Open book" again to open a different book. Nothing is remembered between visits.
 
