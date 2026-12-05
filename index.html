@@ -837,16 +837,22 @@
   <script src="reader-dependencies/fonts.js"></script>
   <script src="reader-dependencies/reader.js"></script>
   <script>
-    book = ePub("how-to-epub-v1.0.0.epub");
-    $("scripts-control").value = "on";
-    book.loaded.metadata.then((metadata) => {
-      $("book-title").textContent = metadata.title;
-      $("book-title").hidden = false;
+    window.addEventListener("load", async function () {
+      try {
+        book = ePub("how-to-epub-v1.0.0.epub");
+        await book.opened;
+        $("scripts-control").value = "on";
+        const metadata = await book.loaded.metadata;
+        $("book-title").textContent = metadata.title;
+        $("book-title").hidden = false;
+        showMetadata();
+        buildContents();
+        book.ready.then(() => book.locations.generate(1600));
+        await render();
+      } catch (error) {
+        console.error("Start book failed:", error);
+      }
     });
-    book.ready.then(() => book.locations.generate(1600));
-    showMetadata();
-    buildContents();
-    render();
   </script>
 </body>
 </html>
