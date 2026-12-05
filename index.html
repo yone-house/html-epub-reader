@@ -837,9 +837,11 @@
   <script src="reader-dependencies/fonts.js"></script>
   <script src="reader-dependencies/reader.js"></script>
   <script>
+    //online version: open the guide on load, with its scripts allowed
     window.addEventListener("load", async function () {
       try {
-        book = ePub("how-to-epub-v1.0.0.epub");
+        const response = await fetch("how-to-epub-v1.0.0.epub");
+        book = ePub(await response.arrayBuffer());
         await book.opened;
         $("scripts-control").value = "on";
         const metadata = await book.loaded.metadata;
