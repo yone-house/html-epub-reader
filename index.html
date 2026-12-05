@@ -837,18 +837,9 @@
   <script src="reader-dependencies/fonts.js"></script>
   <script src="reader-dependencies/reader.js"></script>
   <script>
-    async function openGuide() {
-      const response = await fetch("how-to-epub-v1.0.0.epub");
-      if (!response.ok) {
-        return;
-      }
-      const files = new DataTransfer();
-      files.items.add(new File([await response.blob()], "how-to-epub-v1.0.0.epub"));
-      const input = document.getElementById("book-file");
-      input.files = files.files;
-      input.dispatchEvent(new Event("change"));
-    }
-    openGuide();
+    fetch("how-to-epub-v1.0.0.epub")
+      .then((response) => response.arrayBuffer())
+      .then((data) => openBook(data, "how-to-epub-v1.0.0.epub", "on"));
   </script>
 </body>
 </html>
