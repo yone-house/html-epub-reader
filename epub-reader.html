@@ -1275,7 +1275,7 @@ async function render() {
   rendition.on("touchend", function (event) {
     const across = event.changedTouches[0].clientX - swipeStartX;
     const down = event.changedTouches[0].clientY - swipeStartY;
-    if (Math.abs(across) >= 50 && Math.abs(across) >= Math.abs(down)) {
+    if (Math.abs(across) >= 80 && Math.abs(across) >= Math.abs(down) * 2) {
       turnPage(across < 0);
     }
   });
