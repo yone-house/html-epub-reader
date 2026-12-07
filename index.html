@@ -469,7 +469,7 @@
 
     /* Script allow styles*/
 
-    #scripts-dialog {
+    #scripts-dialog, #start-dialog {
       background: var(--toolbar-bg);
       color: var(--text);
       border: none;
@@ -478,16 +478,16 @@
       max-width: min(420px, 90vw);
     }
 
-    #scripts-dialog::backdrop {
+    #scripts-dialog::backdrop, #start-dialog::backdrop {
       backdrop-filter: blur(3px);
     }
 
-    #scripts-dialog h2 {
+    #scripts-dialog h2, #start-dialog h2 {
       margin-top: 0;
       font-size: 1.1rem;
     }
 
-    #scripts-dialog form {
+    #scripts-dialog form, #start-dialog form {
       display: flex;
       gap: 8px;
       justify-content: flex-end;
@@ -831,22 +831,36 @@
     </form>
   </dialog>
   
+  <dialog id="start-dialog" aria-labelledby="start-dialog-title">
+    <h2 id="start-dialog-title">Welcome!</h2>
+    <p>Open a book from your computer, or open a guide for how to make your own EPUB.</p>
+    <p>New books can always be opened with "Open book" button on the top left.</p>
+    <form method="dialog">
+      <button id="start-own" value="own">Open your own book</button>
+      <button id="start-guide" value="guide" autofocus>Open EPUB guide</button>
+    </form>
+  </dialog>
+
   <!--scripts-->
   <script src="reader-dependencies/fluoro-riso.js" data-button="false"></script>
   <script src="reader-dependencies/fonts.js"></script>
   <script src="reader-dependencies/reader.js"></script>
   <script>
-    //opening epub guide on start in online homepage
-    book = ePub("how-to-epub-v1.0.1.epub");
-    $("scripts-control").value = "on";
-    book.loaded.metadata.then((metadata) => {
-      $("book-title").textContent = metadata.title;
-      $("book-title").hidden = false;
-      showMetadata();
-    });
-    book.ready.then(() => book.locations.generate(1600));
-    buildContents();
-    render();
+    function openGuide() {
+      book = ePub("how-to-epub-v1.0.1.epub");
+      $("scripts-control").value = "on";
+      book.loaded.metadata.then((metadata) => {
+        $("book-title").textContent = metadata.title;
+        $("book-title").hidden = false;
+        showMetadata();
+      });
+      book.ready.then(() => book.locations.generate(1600));
+      buildContents();
+      render();
+    }
+    $("start-own").addEventListener("click", () => $("book-file").click());
+    $("start-guide").addEventListener("click", openGuide);
+    $("start-dialog").showModal();
   </script>
 </body>
 </html>
